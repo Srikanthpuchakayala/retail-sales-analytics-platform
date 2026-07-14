@@ -25,3 +25,5 @@ Build an end-to-end Retail Sales Analytics Platform using GCP services such as C
 ## Project Status
 
 Sprint 0 - Project Initialization
+
+This is a temporary line for Git Lab 2.
